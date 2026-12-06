@@ -1,0 +1,1663 @@
+{
+  "nota": "Dati INVENTATI per test, non reali.",
+  "corse": [
+    {
+      "id": "MON-01",
+      "data": "2026-12-10",
+      "ippodromo": "Montecatini",
+      "nome": "Premio Esempio (TQQ)",
+      "categoria": "tris",
+      "distanza": 2060,
+      "partenza": "nastri",
+      "montepremi": 12100,
+      "partenti": [
+        {
+          "numero": 1,
+          "cavallo": "Aurora del Sesana",
+          "eta": 7,
+          "guidatore": "S. Conti",
+          "allenatore": "All. Bruno",
+          "proprietario": "Scuderia Collina",
+          "prezzo": 6.0,
+          "estero": false,
+          "penalita_m": 20,
+          "quota": 4.45,
+          "guadagni_12m": 157774,
+          "giorni_ultima_corsa": 10,
+          "guidatore_pct_vittorie": 0.07,
+          "allenatore_pct_vittorie": 0.12,
+          "storico": [
+            {
+              "data": "2026-11-14",
+              "ippodromo": "Napoli",
+              "distanza": 1600,
+              "partenza": "autostart",
+              "posto": 4,
+              "riduzione_km": 71.0,
+              "guidatore": "D. Ferri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-04",
+              "ippodromo": "Firenze",
+              "distanza": 2640,
+              "partenza": "autostart",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "D. Ferri",
+              "rottura": true
+            },
+            {
+              "data": "2026-11-02",
+              "ippodromo": "Vincennes",
+              "distanza": 1640,
+              "partenza": "autostart",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "F. Gallo",
+              "rottura": true
+            },
+            {
+              "data": "2026-11-04",
+              "ippodromo": "Vincennes",
+              "distanza": 2640,
+              "partenza": "nastri",
+              "posto": 9,
+              "riduzione_km": 74.6,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-21",
+              "ippodromo": "Firenze",
+              "distanza": 2640,
+              "partenza": "nastri",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "M. Bianchi",
+              "rottura": true
+            },
+            {
+              "data": "2026-10-19",
+              "ippodromo": "Montecatini",
+              "distanza": 1600,
+              "partenza": "autostart",
+              "posto": 8,
+              "riduzione_km": 73.9,
+              "guidatore": "D. Ferri",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-19",
+              "ippodromo": "Napoli",
+              "distanza": 2100,
+              "partenza": "nastri",
+              "posto": 5,
+              "riduzione_km": 71.7,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-03",
+              "ippodromo": "Vincennes",
+              "distanza": 1640,
+              "partenza": "nastri",
+              "posto": 9,
+              "riduzione_km": 73.0,
+              "guidatore": "S. Conti",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "cavallo": "Bufera Jet",
+          "eta": 8,
+          "guidatore": "P. Greco",
+          "allenatore": "All. Moretti",
+          "proprietario": "Scuderia Collina",
+          "prezzo": 7.0,
+          "estero": false,
+          "penalita_m": 0,
+          "quota": 6.45,
+          "guadagni_12m": 94667,
+          "giorni_ultima_corsa": 16,
+          "guidatore_pct_vittorie": 0.11,
+          "allenatore_pct_vittorie": 0.08,
+          "storico": [
+            {
+              "data": "2026-11-25",
+              "ippodromo": "Vincennes",
+              "distanza": 1600,
+              "partenza": "nastri",
+              "posto": 6,
+              "riduzione_km": 74.0,
+              "guidatore": "P. Greco",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-03",
+              "ippodromo": "Montecatini",
+              "distanza": 2100,
+              "partenza": "nastri",
+              "posto": 8,
+              "riduzione_km": 74.0,
+              "guidatore": "M. Bianchi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-21",
+              "ippodromo": "Vincennes",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "F. Gallo",
+              "rottura": true
+            },
+            {
+              "data": "2026-11-01",
+              "ippodromo": "Napoli",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": 3,
+              "riduzione_km": 73.6,
+              "guidatore": "P. Greco",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-05",
+              "ippodromo": "Firenze",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "D. Ferri",
+              "rottura": true
+            },
+            {
+              "data": "2026-10-03",
+              "ippodromo": "Firenze",
+              "distanza": 2100,
+              "partenza": "nastri",
+              "posto": 7,
+              "riduzione_km": 73.2,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-09",
+              "ippodromo": "Napoli",
+              "distanza": 2640,
+              "partenza": "nastri",
+              "posto": 7,
+              "riduzione_km": 75.3,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "cavallo": "Cometa Bi",
+          "eta": 5,
+          "guidatore": "M. Bianchi",
+          "allenatore": "All. Bruno",
+          "proprietario": "Allevamento Arno",
+          "prezzo": 16.0,
+          "estero": false,
+          "penalita_m": 0,
+          "quota": 15.48,
+          "guadagni_12m": 159435,
+          "giorni_ultima_corsa": 18,
+          "guidatore_pct_vittorie": 0.17,
+          "allenatore_pct_vittorie": 0.12,
+          "storico": [
+            {
+              "data": "2026-11-14",
+              "ippodromo": "Vincennes",
+              "distanza": 1640,
+              "partenza": "nastri",
+              "posto": 10,
+              "riduzione_km": 73.3,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-20",
+              "ippodromo": "Montecatini",
+              "distanza": 2640,
+              "partenza": "nastri",
+              "posto": 9,
+              "riduzione_km": 72.5,
+              "guidatore": "D. Ferri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-21",
+              "ippodromo": "Napoli",
+              "distanza": 2100,
+              "partenza": "autostart",
+              "posto": 4,
+              "riduzione_km": 70.8,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-11",
+              "ippodromo": "Vincennes",
+              "distanza": 1600,
+              "partenza": "autostart",
+              "posto": 2,
+              "riduzione_km": 70.5,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-20",
+              "ippodromo": "Montecatini",
+              "distanza": 2060,
+              "partenza": "autostart",
+              "posto": 4,
+              "riduzione_km": 73.6,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-20",
+              "ippodromo": "Milano",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": 2,
+              "riduzione_km": 71.1,
+              "guidatore": "P. Greco",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "cavallo": "Dardo Rosso",
+          "eta": 7,
+          "guidatore": "P. Greco",
+          "allenatore": "All. Fontana",
+          "proprietario": "Scuderia Cupola",
+          "prezzo": 6.5,
+          "estero": false,
+          "penalita_m": 0,
+          "quota": 22.94,
+          "guadagni_12m": 74404,
+          "giorni_ultima_corsa": 37,
+          "guidatore_pct_vittorie": 0.11,
+          "allenatore_pct_vittorie": 0.15,
+          "storico": [
+            {
+              "data": "2026-11-17",
+              "ippodromo": "Milano",
+              "distanza": 1640,
+              "partenza": "autostart",
+              "posto": 9,
+              "riduzione_km": 75.1,
+              "guidatore": "F. Gallo",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-23",
+              "ippodromo": "Milano",
+              "distanza": 1600,
+              "partenza": "nastri",
+              "posto": 3,
+              "riduzione_km": 72.3,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-11",
+              "ippodromo": "Firenze",
+              "distanza": 2640,
+              "partenza": "autostart",
+              "posto": 4,
+              "riduzione_km": 74.6,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-12",
+              "ippodromo": "Montecatini",
+              "distanza": 2100,
+              "partenza": "autostart",
+              "posto": 5,
+              "riduzione_km": 72.9,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-15",
+              "ippodromo": "Milano",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": 2,
+              "riduzione_km": 71.6,
+              "guidatore": "A. Neri",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "cavallo": "Eclisse Gar",
+          "eta": 6,
+          "guidatore": "P. Greco",
+          "allenatore": "All. Bruno",
+          "proprietario": "Allevamento Arno",
+          "prezzo": 13.0,
+          "estero": false,
+          "penalita_m": 20,
+          "quota": 25.5,
+          "guadagni_12m": 130691,
+          "giorni_ultima_corsa": 48,
+          "guidatore_pct_vittorie": 0.11,
+          "allenatore_pct_vittorie": 0.12,
+          "storico": [
+            {
+              "data": "2026-11-27",
+              "ippodromo": "Montecatini",
+              "distanza": 1600,
+              "partenza": "nastri",
+              "posto": 4,
+              "riduzione_km": 72.9,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-03",
+              "ippodromo": "Napoli",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": 7,
+              "riduzione_km": 74.2,
+              "guidatore": "M. Bianchi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-05",
+              "ippodromo": "Montecatini",
+              "distanza": 1640,
+              "partenza": "autostart",
+              "posto": 10,
+              "riduzione_km": 75.0,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-16",
+              "ippodromo": "Milano",
+              "distanza": 2640,
+              "partenza": "autostart",
+              "posto": 9,
+              "riduzione_km": 73.2,
+              "guidatore": "G. Rossi",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-17",
+              "ippodromo": "Firenze",
+              "distanza": 1600,
+              "partenza": "nastri",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "A. Neri",
+              "rottura": true
+            },
+            {
+              "data": "2026-10-01",
+              "ippodromo": "Milano",
+              "distanza": 1640,
+              "partenza": "autostart",
+              "posto": 5,
+              "riduzione_km": 73.0,
+              "guidatore": "S. Conti",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "cavallo": "Falco Mago",
+          "eta": 5,
+          "guidatore": "F. Gallo",
+          "allenatore": "All. Fontana",
+          "proprietario": "Scuderia Collina",
+          "prezzo": 20.5,
+          "estero": false,
+          "penalita_m": 0,
+          "quota": 27.12,
+          "guadagni_12m": 178663,
+          "giorni_ultima_corsa": 44,
+          "guidatore_pct_vittorie": 0.14,
+          "allenatore_pct_vittorie": 0.15,
+          "storico": [
+            {
+              "data": "2026-11-05",
+              "ippodromo": "Vincennes",
+              "distanza": 2640,
+              "partenza": "autostart",
+              "posto": 9,
+              "riduzione_km": 73.1,
+              "guidatore": "P. Greco",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-01",
+              "ippodromo": "Firenze",
+              "distanza": 2640,
+              "partenza": "autostart",
+              "posto": 3,
+              "riduzione_km": 72.9,
+              "guidatore": "M. Bianchi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-22",
+              "ippodromo": "Vincennes",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": 2,
+              "riduzione_km": 74.9,
+              "guidatore": "G. Rossi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-02",
+              "ippodromo": "Montecatini",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": 9,
+              "riduzione_km": 70.6,
+              "guidatore": "M. Bianchi",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-17",
+              "ippodromo": "Vincennes",
+              "distanza": 2640,
+              "partenza": "autostart",
+              "posto": 5,
+              "riduzione_km": 72.8,
+              "guidatore": "P. Greco",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-23",
+              "ippodromo": "Vincennes",
+              "distanza": 1640,
+              "partenza": "nastri",
+              "posto": 9,
+              "riduzione_km": 75.0,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-14",
+              "ippodromo": "Montecatini",
+              "distanza": 1640,
+              "partenza": "nastri",
+              "posto": 8,
+              "riduzione_km": 72.1,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-22",
+              "ippodromo": "Milano",
+              "distanza": 1640,
+              "partenza": "autostart",
+              "posto": 3,
+              "riduzione_km": 75.2,
+              "guidatore": "S. Conti",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "cavallo": "Gioiello Sm",
+          "eta": 5,
+          "guidatore": "L. Verdi",
+          "allenatore": "All. Moretti",
+          "proprietario": "Stall Nord",
+          "prezzo": 8.5,
+          "estero": false,
+          "penalita_m": 0,
+          "quota": 13.03,
+          "guadagni_12m": 132732,
+          "giorni_ultima_corsa": 17,
+          "guidatore_pct_vittorie": 0.12,
+          "allenatore_pct_vittorie": 0.08,
+          "storico": [
+            {
+              "data": "2026-11-17",
+              "ippodromo": "Napoli",
+              "distanza": 2100,
+              "partenza": "nastri",
+              "posto": 7,
+              "riduzione_km": 71.5,
+              "guidatore": "S. Conti",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-01",
+              "ippodromo": "Milano",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "P. Greco",
+              "rottura": true
+            },
+            {
+              "data": "2026-11-11",
+              "ippodromo": "Vincennes",
+              "distanza": 2100,
+              "partenza": "nastri",
+              "posto": 9,
+              "riduzione_km": 75.3,
+              "guidatore": "M. Bianchi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-04",
+              "ippodromo": "Montecatini",
+              "distanza": 1640,
+              "partenza": "nastri",
+              "posto": 5,
+              "riduzione_km": 70.7,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-27",
+              "ippodromo": "Napoli",
+              "distanza": 1640,
+              "partenza": "nastri",
+              "posto": 7,
+              "riduzione_km": 71.2,
+              "guidatore": "P. Greco",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "cavallo": "Lampo di Toscana",
+          "eta": 6,
+          "guidatore": "S. Conti",
+          "allenatore": "All. Santini",
+          "proprietario": "Scuderia Collina",
+          "prezzo": 18.5,
+          "estero": false,
+          "penalita_m": 0,
+          "quota": 13.79,
+          "guadagni_12m": 23982,
+          "giorni_ultima_corsa": 24,
+          "guidatore_pct_vittorie": 0.07,
+          "allenatore_pct_vittorie": 0.2,
+          "storico": [
+            {
+              "data": "2026-11-03",
+              "ippodromo": "Vincennes",
+              "distanza": 2060,
+              "partenza": "autostart",
+              "posto": 2,
+              "riduzione_km": 71.8,
+              "guidatore": "M. Bianchi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-18",
+              "ippodromo": "Napoli",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": 10,
+              "riduzione_km": 71.1,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-09",
+              "ippodromo": "Montecatini",
+              "distanza": 1640,
+              "partenza": "autostart",
+              "posto": 4,
+              "riduzione_km": 75.2,
+              "guidatore": "F. Gallo",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-10",
+              "ippodromo": "Napoli",
+              "distanza": 1640,
+              "partenza": "autostart",
+              "posto": 5,
+              "riduzione_km": 72.2,
+              "guidatore": "G. Rossi",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 9,
+          "cavallo": "Mistral Fi",
+          "eta": 4,
+          "guidatore": "F. Gallo",
+          "allenatore": "All. Santini",
+          "proprietario": "Scuderia Collina",
+          "prezzo": 17.5,
+          "estero": false,
+          "penalita_m": 20,
+          "quota": 29.38,
+          "guadagni_12m": 139803,
+          "giorni_ultima_corsa": 37,
+          "guidatore_pct_vittorie": 0.14,
+          "allenatore_pct_vittorie": 0.2,
+          "storico": [
+            {
+              "data": "2026-11-22",
+              "ippodromo": "Napoli",
+              "distanza": 1600,
+              "partenza": "nastri",
+              "posto": 9,
+              "riduzione_km": 74.7,
+              "guidatore": "D. Ferri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-23",
+              "ippodromo": "Firenze",
+              "distanza": 2060,
+              "partenza": "autostart",
+              "posto": 6,
+              "riduzione_km": 71.5,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-02",
+              "ippodromo": "Firenze",
+              "distanza": 2060,
+              "partenza": "autostart",
+              "posto": 2,
+              "riduzione_km": 73.6,
+              "guidatore": "F. Gallo",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-03",
+              "ippodromo": "Napoli",
+              "distanza": 1600,
+              "partenza": "nastri",
+              "posto": 10,
+              "riduzione_km": 71.7,
+              "guidatore": "F. Gallo",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-06",
+              "ippodromo": "Milano",
+              "distanza": 1640,
+              "partenza": "nastri",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "G. Rossi",
+              "rottura": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FIR-01",
+      "data": "2026-12-13",
+      "ippodromo": "Firenze",
+      "nome": "Gran Premio Esempio",
+      "categoria": "gruppo2",
+      "distanza": 1640,
+      "partenza": "autostart",
+      "montepremi": 66000,
+      "partenti": [
+        {
+          "numero": 1,
+          "cavallo": "Nebbia d'Oro",
+          "eta": 6,
+          "guidatore": "F. Gallo",
+          "allenatore": "All. Moretti",
+          "proprietario": "Scuderia Cupola",
+          "prezzo": 9.0,
+          "estero": false,
+          "penalita_m": 0,
+          "quota": 29.03,
+          "guadagni_12m": 86146,
+          "giorni_ultima_corsa": 20,
+          "guidatore_pct_vittorie": 0.14,
+          "allenatore_pct_vittorie": 0.08,
+          "storico": [
+            {
+              "data": "2026-11-13",
+              "ippodromo": "Montecatini",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": 5,
+              "riduzione_km": 73.0,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-03",
+              "ippodromo": "Milano",
+              "distanza": 1600,
+              "partenza": "autostart",
+              "posto": 3,
+              "riduzione_km": 72.5,
+              "guidatore": "G. Rossi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-10",
+              "ippodromo": "Firenze",
+              "distanza": 2060,
+              "partenza": "autostart",
+              "posto": 10,
+              "riduzione_km": 75.3,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-13",
+              "ippodromo": "Milano",
+              "distanza": 2640,
+              "partenza": "nastri",
+              "posto": 3,
+              "riduzione_km": 71.9,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-21",
+              "ippodromo": "Napoli",
+              "distanza": 2640,
+              "partenza": "autostart",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "G. Rossi",
+              "rottura": true
+            },
+            {
+              "data": "2026-10-26",
+              "ippodromo": "Firenze",
+              "distanza": 2640,
+              "partenza": "autostart",
+              "posto": 1,
+              "riduzione_km": 70.7,
+              "guidatore": "S. Conti",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "cavallo": "Orione Ok",
+          "eta": 7,
+          "guidatore": "M. Bianchi",
+          "allenatore": "All. Fontana",
+          "proprietario": "Scuderia Collina",
+          "prezzo": 15.5,
+          "estero": false,
+          "penalita_m": 0,
+          "quota": 19.46,
+          "guadagni_12m": 69109,
+          "giorni_ultima_corsa": 38,
+          "guidatore_pct_vittorie": 0.17,
+          "allenatore_pct_vittorie": 0.15,
+          "storico": [
+            {
+              "data": "2026-11-24",
+              "ippodromo": "Vincennes",
+              "distanza": 1600,
+              "partenza": "autostart",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "M. Bianchi",
+              "rottura": true
+            },
+            {
+              "data": "2026-11-09",
+              "ippodromo": "Montecatini",
+              "distanza": 2100,
+              "partenza": "nastri",
+              "posto": 4,
+              "riduzione_km": 74.1,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-16",
+              "ippodromo": "Napoli",
+              "distanza": 2100,
+              "partenza": "autostart",
+              "posto": 8,
+              "riduzione_km": 75.1,
+              "guidatore": "F. Gallo",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-21",
+              "ippodromo": "Firenze",
+              "distanza": 2640,
+              "partenza": "autostart",
+              "posto": 10,
+              "riduzione_km": 71.2,
+              "guidatore": "F. Gallo",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-20",
+              "ippodromo": "Vincennes",
+              "distanza": 2060,
+              "partenza": "autostart",
+              "posto": 1,
+              "riduzione_km": 72.9,
+              "guidatore": "P. Greco",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-23",
+              "ippodromo": "Firenze",
+              "distanza": 1600,
+              "partenza": "nastri",
+              "posto": 5,
+              "riduzione_km": 74.0,
+              "guidatore": "F. Gallo",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "cavallo": "Pepita Wise",
+          "eta": 7,
+          "guidatore": "P. Greco",
+          "allenatore": "All. Fontana",
+          "proprietario": "Scuderia Collina",
+          "prezzo": 22.0,
+          "estero": false,
+          "penalita_m": 0,
+          "quota": 17.28,
+          "guadagni_12m": 86703,
+          "giorni_ultima_corsa": 12,
+          "guidatore_pct_vittorie": 0.11,
+          "allenatore_pct_vittorie": 0.15,
+          "storico": [
+            {
+              "data": "2026-11-03",
+              "ippodromo": "Vincennes",
+              "distanza": 2100,
+              "partenza": "nastri",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "F. Gallo",
+              "rottura": true
+            },
+            {
+              "data": "2026-11-03",
+              "ippodromo": "Vincennes",
+              "distanza": 1640,
+              "partenza": "autostart",
+              "posto": 3,
+              "riduzione_km": 74.2,
+              "guidatore": "F. Gallo",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-20",
+              "ippodromo": "Vincennes",
+              "distanza": 1640,
+              "partenza": "nastri",
+              "posto": 2,
+              "riduzione_km": 74.0,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-13",
+              "ippodromo": "Montecatini",
+              "distanza": 2100,
+              "partenza": "autostart",
+              "posto": 1,
+              "riduzione_km": 75.2,
+              "guidatore": "P. Greco",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-14",
+              "ippodromo": "Milano",
+              "distanza": 1640,
+              "partenza": "nastri",
+              "posto": 6,
+              "riduzione_km": 71.1,
+              "guidatore": "S. Conti",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-27",
+              "ippodromo": "Napoli",
+              "distanza": 2060,
+              "partenza": "autostart",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "A. Neri",
+              "rottura": true
+            },
+            {
+              "data": "2026-10-09",
+              "ippodromo": "Milano",
+              "distanza": 2060,
+              "partenza": "autostart",
+              "posto": 7,
+              "riduzione_km": 72.5,
+              "guidatore": "M. Bianchi",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "cavallo": "Quasar Lux",
+          "eta": 6,
+          "guidatore": "S. Conti",
+          "allenatore": "All. Fontana",
+          "proprietario": "Scuderia Collina",
+          "prezzo": 10.0,
+          "estero": false,
+          "penalita_m": 0,
+          "quota": 3.26,
+          "guadagni_12m": 178533,
+          "giorni_ultima_corsa": 25,
+          "guidatore_pct_vittorie": 0.07,
+          "allenatore_pct_vittorie": 0.15,
+          "storico": [
+            {
+              "data": "2026-11-14",
+              "ippodromo": "Vincennes",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": 4,
+              "riduzione_km": 74.4,
+              "guidatore": "D. Ferri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-18",
+              "ippodromo": "Vincennes",
+              "distanza": 2100,
+              "partenza": "autostart",
+              "posto": 2,
+              "riduzione_km": 70.7,
+              "guidatore": "D. Ferri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-21",
+              "ippodromo": "Milano",
+              "distanza": 1640,
+              "partenza": "nastri",
+              "posto": 1,
+              "riduzione_km": 75.1,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-11",
+              "ippodromo": "Milano",
+              "distanza": 2100,
+              "partenza": "nastri",
+              "posto": 5,
+              "riduzione_km": 74.2,
+              "guidatore": "F. Gallo",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-10",
+              "ippodromo": "Napoli",
+              "distanza": 1640,
+              "partenza": "nastri",
+              "posto": 2,
+              "riduzione_km": 71.3,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "cavallo": "Rubino Prav",
+          "eta": 8,
+          "guidatore": "M. Bianchi",
+          "allenatore": "All. Bruno",
+          "proprietario": "Stall Nord",
+          "prezzo": 14.5,
+          "estero": false,
+          "penalita_m": 0,
+          "quota": 14.57,
+          "guadagni_12m": 92250,
+          "giorni_ultima_corsa": 55,
+          "guidatore_pct_vittorie": 0.17,
+          "allenatore_pct_vittorie": 0.12,
+          "storico": [
+            {
+              "data": "2026-11-07",
+              "ippodromo": "Firenze",
+              "distanza": 2640,
+              "partenza": "autostart",
+              "posto": 3,
+              "riduzione_km": 72.2,
+              "guidatore": "M. Bianchi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-09",
+              "ippodromo": "Vincennes",
+              "distanza": 2060,
+              "partenza": "autostart",
+              "posto": 1,
+              "riduzione_km": 74.2,
+              "guidatore": "D. Ferri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-07",
+              "ippodromo": "Napoli",
+              "distanza": 2640,
+              "partenza": "nastri",
+              "posto": 6,
+              "riduzione_km": 74.3,
+              "guidatore": "P. Greco",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-05",
+              "ippodromo": "Vincennes",
+              "distanza": 2060,
+              "partenza": "autostart",
+              "posto": 2,
+              "riduzione_km": 71.9,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-14",
+              "ippodromo": "Milano",
+              "distanza": 2100,
+              "partenza": "autostart",
+              "posto": 3,
+              "riduzione_km": 70.7,
+              "guidatore": "P. Greco",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-01",
+              "ippodromo": "Montecatini",
+              "distanza": 2100,
+              "partenza": "nastri",
+              "posto": 9,
+              "riduzione_km": 74.8,
+              "guidatore": "P. Greco",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-08",
+              "ippodromo": "Firenze",
+              "distanza": 1600,
+              "partenza": "autostart",
+              "posto": 9,
+              "riduzione_km": 75.4,
+              "guidatore": "M. Bianchi",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "cavallo": "Saetta Grif",
+          "eta": 8,
+          "guidatore": "P. Greco",
+          "allenatore": "All. Santini",
+          "proprietario": "Scuderia Collina",
+          "prezzo": 5.0,
+          "estero": false,
+          "penalita_m": 0,
+          "quota": 5.34,
+          "guadagni_12m": 154260,
+          "giorni_ultima_corsa": 9,
+          "guidatore_pct_vittorie": 0.11,
+          "allenatore_pct_vittorie": 0.2,
+          "storico": [
+            {
+              "data": "2026-11-17",
+              "ippodromo": "Napoli",
+              "distanza": 2060,
+              "partenza": "autostart",
+              "posto": 2,
+              "riduzione_km": 70.9,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-26",
+              "ippodromo": "Vincennes",
+              "distanza": 1640,
+              "partenza": "autostart",
+              "posto": 1,
+              "riduzione_km": 73.2,
+              "guidatore": "P. Greco",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-21",
+              "ippodromo": "Firenze",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": 9,
+              "riduzione_km": 71.7,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-23",
+              "ippodromo": "Milano",
+              "distanza": 2100,
+              "partenza": "autostart",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "G. Rossi",
+              "rottura": true
+            },
+            {
+              "data": "2026-10-03",
+              "ippodromo": "Milano",
+              "distanza": 2100,
+              "partenza": "autostart",
+              "posto": 7,
+              "riduzione_km": 75.1,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-23",
+              "ippodromo": "Napoli",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": 7,
+              "riduzione_km": 71.5,
+              "guidatore": "F. Gallo",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "cavallo": "Tornado Ics",
+          "eta": 7,
+          "guidatore": "M. Bianchi",
+          "allenatore": "All. Bruno",
+          "proprietario": "Allevamento Arno",
+          "prezzo": 10.5,
+          "estero": false,
+          "penalita_m": 0,
+          "quota": 24.92,
+          "guadagni_12m": 65505,
+          "giorni_ultima_corsa": 36,
+          "guidatore_pct_vittorie": 0.17,
+          "allenatore_pct_vittorie": 0.12,
+          "storico": [
+            {
+              "data": "2026-11-04",
+              "ippodromo": "Vincennes",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": 10,
+              "riduzione_km": 71.4,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-20",
+              "ippodromo": "Firenze",
+              "distanza": 1600,
+              "partenza": "nastri",
+              "posto": 1,
+              "riduzione_km": 71.6,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-06",
+              "ippodromo": "Napoli",
+              "distanza": 1600,
+              "partenza": "nastri",
+              "posto": 6,
+              "riduzione_km": 74.2,
+              "guidatore": "M. Bianchi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-07",
+              "ippodromo": "Firenze",
+              "distanza": 2060,
+              "partenza": "nastri",
+              "posto": 1,
+              "riduzione_km": 72.1,
+              "guidatore": "D. Ferri",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-15",
+              "ippodromo": "Firenze",
+              "distanza": 2060,
+              "partenza": "autostart",
+              "posto": 1,
+              "riduzione_km": 70.9,
+              "guidatore": "M. Bianchi",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "cavallo": "Uragano Dei",
+          "eta": 4,
+          "guidatore": "S. Conti",
+          "allenatore": "All. Fontana",
+          "proprietario": "Allevamento Arno",
+          "prezzo": 11.5,
+          "estero": false,
+          "penalita_m": 0,
+          "quota": 23.48,
+          "guadagni_12m": 85923,
+          "giorni_ultima_corsa": 59,
+          "guidatore_pct_vittorie": 0.07,
+          "allenatore_pct_vittorie": 0.15,
+          "storico": [
+            {
+              "data": "2026-11-07",
+              "ippodromo": "Milano",
+              "distanza": 2100,
+              "partenza": "nastri",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "A. Neri",
+              "rottura": true
+            },
+            {
+              "data": "2026-11-01",
+              "ippodromo": "Napoli",
+              "distanza": 2100,
+              "partenza": "autostart",
+              "posto": 7,
+              "riduzione_km": 70.7,
+              "guidatore": "G. Rossi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-09",
+              "ippodromo": "Firenze",
+              "distanza": 1600,
+              "partenza": "autostart",
+              "posto": 10,
+              "riduzione_km": 72.2,
+              "guidatore": "F. Gallo",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-02",
+              "ippodromo": "Milano",
+              "distanza": 2640,
+              "partenza": "nastri",
+              "posto": 5,
+              "riduzione_km": 72.0,
+              "guidatore": "M. Bianchi",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-04",
+              "ippodromo": "Napoli",
+              "distanza": 1640,
+              "partenza": "nastri",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "D. Ferri",
+              "rottura": true
+            },
+            {
+              "data": "2026-10-27",
+              "ippodromo": "Napoli",
+              "distanza": 2100,
+              "partenza": "autostart",
+              "posto": 8,
+              "riduzione_km": 71.4,
+              "guidatore": "F. Gallo",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-20",
+              "ippodromo": "Firenze",
+              "distanza": 1640,
+              "partenza": "nastri",
+              "posto": 6,
+              "riduzione_km": 72.8,
+              "guidatore": "M. Bianchi",
+              "rottura": false
+            }
+          ]
+        },
+        {
+          "numero": 9,
+          "cavallo": "Vento di Pistoia",
+          "eta": 5,
+          "guidatore": "A. Neri",
+          "allenatore": "All. Fontana",
+          "proprietario": "Allevamento Arno",
+          "prezzo": 12.0,
+          "estero": false,
+          "penalita_m": 0,
+          "quota": 20.12,
+          "guadagni_12m": 131272,
+          "giorni_ultima_corsa": 42,
+          "guidatore_pct_vittorie": 0.09,
+          "allenatore_pct_vittorie": 0.15,
+          "storico": [
+            {
+              "data": "2026-11-04",
+              "ippodromo": "Montecatini",
+              "distanza": 2100,
+              "partenza": "nastri",
+              "posto": 10,
+              "riduzione_km": 70.9,
+              "guidatore": "M. Bianchi",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-06",
+              "ippodromo": "Firenze",
+              "distanza": 2100,
+              "partenza": "autostart",
+              "posto": 7,
+              "riduzione_km": 72.8,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-25",
+              "ippodromo": "Milano",
+              "distanza": 1600,
+              "partenza": "nastri",
+              "posto": 5,
+              "riduzione_km": 73.3,
+              "guidatore": "S. Conti",
+              "rottura": false
+            },
+            {
+              "data": "2026-11-07",
+              "ippodromo": "Napoli",
+              "distanza": 2060,
+              "partenza": "autostart",
+              "posto": 3,
+              "riduzione_km": 71.7,
+              "guidatore": "L. Verdi",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-07",
+              "ippodromo": "Milano",
+              "distanza": 2640,
+              "partenza": "autostart",
+              "posto": 7,
+              "riduzione_km": 71.8,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-21",
+              "ippodromo": "Montecatini",
+              "distanza": 1640,
+              "partenza": "nastri",
+              "posto": 1,
+              "riduzione_km": 71.0,
+              "guidatore": "P. Greco",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-27",
+              "ippodromo": "Napoli",
+              "distanza": 1640,
+              "partenza": "nastri",
+              "posto": 1,
+              "riduzione_km": 74.9,
+              "guidatore": "A. Neri",
+              "rottura": false
+            },
+            {
+              "data": "2026-10-20",
+              "ippodromo": "Vincennes",
+              "distanza": 1640,
+              "partenza": "autostart",
+              "posto": null,
+              "riduzione_km": null,
+              "guidatore": "M. Bianchi",
+              "rottura": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "risultati": [
+    {
+      "corsa_id": "MON-01",
+      "cavallo": "Falco Mago",
+      "posto": null,
+      "quota": 27.12,
+      "rottura": true,
+      "miglior_tempo_corsa": false,
+      "record_personale": false,
+      "premio_vinto": 0,
+      "penalita_m": 0
+    },
+    {
+      "corsa_id": "MON-01",
+      "cavallo": "Cometa Bi",
+      "posto": null,
+      "quota": 15.48,
+      "rottura": true,
+      "miglior_tempo_corsa": false,
+      "record_personale": false,
+      "premio_vinto": 0,
+      "penalita_m": 0
+    },
+    {
+      "corsa_id": "MON-01",
+      "cavallo": "Dardo Rosso",
+      "posto": null,
+      "quota": 22.94,
+      "rottura": true,
+      "miglior_tempo_corsa": false,
+      "record_personale": false,
+      "premio_vinto": 0,
+      "penalita_m": 0
+    },
+    {
+      "corsa_id": "MON-01",
+      "cavallo": "Eclisse Gar",
+      "posto": 4,
+      "quota": 25.5,
+      "rottura": false,
+      "miglior_tempo_corsa": false,
+      "record_personale": false,
+      "premio_vinto": 968.0,
+      "penalita_m": 20
+    },
+    {
+      "corsa_id": "MON-01",
+      "cavallo": "Lampo di Toscana",
+      "posto": 5,
+      "quota": 13.79,
+      "rottura": false,
+      "miglior_tempo_corsa": false,
+      "record_personale": false,
+      "premio_vinto": 605.0,
+      "penalita_m": 0
+    },
+    {
+      "corsa_id": "MON-01",
+      "cavallo": "Aurora del Sesana",
+      "posto": 6,
+      "quota": 4.45,
+      "rottura": false,
+      "miglior_tempo_corsa": false,
+      "record_personale": false,
+      "premio_vinto": 0,
+      "penalita_m": 20
+    },
+    {
+      "corsa_id": "MON-01",
+      "cavallo": "Gioiello Sm",
+      "posto": null,
+      "quota": 13.03,
+      "rottura": true,
+      "miglior_tempo_corsa": false,
+      "record_personale": true,
+      "premio_vinto": 0,
+      "penalita_m": 0
+    },
+    {
+      "corsa_id": "MON-01",
+      "cavallo": "Bufera Jet",
+      "posto": 8,
+      "quota": 6.45,
+      "rottura": false,
+      "miglior_tempo_corsa": false,
+      "record_personale": false,
+      "premio_vinto": 0,
+      "penalita_m": 0
+    },
+    {
+      "corsa_id": "MON-01",
+      "cavallo": "Mistral Fi",
+      "posto": 9,
+      "quota": 29.38,
+      "rottura": false,
+      "miglior_tempo_corsa": false,
+      "record_personale": false,
+      "premio_vinto": 0,
+      "penalita_m": 20
+    },
+    {
+      "corsa_id": "FIR-01",
+      "cavallo": "Vento di Pistoia",
+      "posto": 1,
+      "quota": 20.12,
+      "rottura": false,
+      "miglior_tempo_corsa": true,
+      "record_personale": false,
+      "premio_vinto": 29700.0,
+      "penalita_m": 0
+    },
+    {
+      "corsa_id": "FIR-01",
+      "cavallo": "Pepita Wise",
+      "posto": 2,
+      "quota": 17.28,
+      "rottura": false,
+      "miglior_tempo_corsa": false,
+      "record_personale": true,
+      "premio_vinto": 13200.0,
+      "penalita_m": 0
+    },
+    {
+      "corsa_id": "FIR-01",
+      "cavallo": "Saetta Grif",
+      "posto": 3,
+      "quota": 5.34,
+      "rottura": false,
+      "miglior_tempo_corsa": false,
+      "record_personale": false,
+      "premio_vinto": 7920.0,
+      "penalita_m": 0
+    },
+    {
+      "corsa_id": "FIR-01",
+      "cavallo": "Rubino Prav",
+      "posto": 4,
+      "quota": 14.57,
+      "rottura": false,
+      "miglior_tempo_corsa": false,
+      "record_personale": true,
+      "premio_vinto": 5280.0,
+      "penalita_m": 0
+    },
+    {
+      "corsa_id": "FIR-01",
+      "cavallo": "Nebbia d'Oro",
+      "posto": 5,
+      "quota": 29.03,
+      "rottura": false,
+      "miglior_tempo_corsa": false,
+      "record_personale": false,
+      "premio_vinto": 3300.0,
+      "penalita_m": 0
+    },
+    {
+      "corsa_id": "FIR-01",
+      "cavallo": "Orione Ok",
+      "posto": 6,
+      "quota": 19.46,
+      "rottura": false,
+      "miglior_tempo_corsa": false,
+      "record_personale": false,
+      "premio_vinto": 0,
+      "penalita_m": 0
+    },
+    {
+      "corsa_id": "FIR-01",
+      "cavallo": "Quasar Lux",
+      "posto": 7,
+      "quota": 3.26,
+      "rottura": false,
+      "miglior_tempo_corsa": false,
+      "record_personale": false,
+      "premio_vinto": 0,
+      "penalita_m": 0
+    },
+    {
+      "corsa_id": "FIR-01",
+      "cavallo": "Uragano Dei",
+      "posto": 8,
+      "quota": 23.48,
+      "rottura": false,
+      "miglior_tempo_corsa": false,
+      "record_personale": false,
+      "premio_vinto": 0,
+      "penalita_m": 0
+    },
+    {
+      "corsa_id": "FIR-01",
+      "cavallo": "Tornado Ics",
+      "posto": 9,
+      "quota": 24.92,
+      "rottura": false,
+      "miglior_tempo_corsa": false,
+      "record_personale": true,
+      "premio_vinto": 0,
+      "penalita_m": 0
+    }
+  ]
+}
